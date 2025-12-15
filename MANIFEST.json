@@ -1,0 +1,124 @@
+{
+  "items": [
+    {
+      "path": "CITATION.cff",
+      "sha256": "2a6dd7b8e12ef5e42efb17cdd7fbe997f354de5e2bfc994c3a545ed4c39a4d06",
+      "bytes": 543
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+      "bytes": 1056
+    },
+    {
+      "path": "README.md",
+      "sha256": "1b803ac13a8975d48b3d0890a7a4ffeaa4310cc4e9caaebccd1ee9198e970332",
+      "bytes": 1977
+    },
+    {
+      "path": "configs/example.yaml",
+      "sha256": "1ebdb9e60656a1ec00aef52bd54807a9ae357cefc61b3fc76f5d50959431b919",
+      "bytes": 101
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "49b39462f070e42464f8b106c77a44b93af955c7271971da5e2b6f6b8cdf8a42",
+      "bytes": 429
+    },
+    {
+      "path": "data/golden/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "data/samples/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "docs/DATA_AVAILABILITY.md",
+      "sha256": "856bb1373dd19c2d58e1265135c429672cf7b02ccfaadfda31b9fb8e723180b6",
+      "bytes": 997
+    },
+    {
+      "path": "docs/PSEUDOCODE_LINKING.md",
+      "sha256": "00d53fb52589ecbea8394477173e7b5b803788e7ca452e8c4a2fe87cb3b95564",
+      "bytes": 699
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "sha256": "293aa53fc0a81c017c5488937415d0f9000c495c5ec93ec64381f10aa8ff105c",
+      "bytes": 1290
+    },
+    {
+      "path": "docs/REVIEWER_CHECKLIST.md",
+      "sha256": "338462da444deb64d0e3048feadb50bb821954e73e1e11818110665dc3cf6e3a",
+      "bytes": 754
+    },
+    {
+      "path": "docs/RUNBOOK.md",
+      "sha256": "ee9d3f127d786152d3d328d27dc9b06c1a6daf036341bd098ee034a73831723d",
+      "bytes": 429
+    },
+    {
+      "path": "environment/ENVIRONMENT.md",
+      "sha256": "af2196ef44e0ece671d803b60dc54c42324aacfb8e848e3c808088df610cebb4",
+      "bytes": 465
+    },
+    {
+      "path": "figures/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "figures/README.md",
+      "sha256": "522d4f7eac01f06304b870b74818a860c3a324ab5986e74e088b84e69f1617f3",
+      "bytes": 92
+    },
+    {
+      "path": "paper/3. 16.12.25 Переклад!!!_СЕМАНТИЧНО_ОРІЄНТОВАНИЙ_МЕТОД_ПОДАННЯ_ЗНАНЬ_У_СИСТЕМАХ.docx",
+      "sha256": "643a5828d386064f1df28dc4a20c5b2073378b502bab04c6d8bceaf55c8a505f",
+      "bytes": 2784193
+    },
+    {
+      "path": "paper/supplementary/EXPLANATION_TRACE_EXAMPLE.md",
+      "sha256": "b0c2224ea0ba19e4671e2d664718dd4b0e3a748b41869533c01c7aca5efd2fc9",
+      "bytes": 287
+    },
+    {
+      "path": "pseudocode/A1_PSI_to_SSI.md",
+      "sha256": "965b5be395e74cb1b0a7783ac218d528eeb377d92d61a26f708cf43217af0ad9",
+      "bytes": 1046
+    },
+    {
+      "path": "pseudocode/A2_STM_UpdateDecay.md",
+      "sha256": "673e5d4fd2699e6bfd5c3fbbe85c5c0c32932607fbbb0966e9ec8b366746f530",
+      "bytes": 916
+    },
+    {
+      "path": "pseudocode/A3_SSI_STM_to_ATTCK_Mapping.md",
+      "sha256": "97cc4c78c139b1a33377e94c34427aaf0fc24dc63ae07f98bfebde4c74421433",
+      "bytes": 1086
+    },
+    {
+      "path": "pseudocode/A4_XAI_Explanation.md",
+      "sha256": "18bb906a130a15cd0d6597fecfd3e29527aec008cbb5b9c1fd47b9cead9157fa",
+      "bytes": 809
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "6f0f9a8da59a61b582a03a663c36e3674227566471288c6e60c5b356c123eb7c",
+      "bytes": 58
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "685e709b44e9d84669b3367aad9135205318ad9ac47da3f426de4bef437ec709",
+      "bytes": 76
+    },
+    {
+      "path": "scripts/make_manifest.py",
+      "sha256": "a632ecd62e5a5ee9a6c590ba4570632beae08e1dbf729026689d09f85e6d5423",
+      "bytes": 1363
+    }
+  ]
+}

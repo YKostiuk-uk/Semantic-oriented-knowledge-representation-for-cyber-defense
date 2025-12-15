@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software/artifact package, please cite it."
+title: "Semantic-oriented knowledge representation for cyber defense: Reproducibility package"
+authors:
+  - family-names: "Kostiuk"
+    given-names: "Yuliia"
+date-released: "2025-12-16"
+version: "0.1.0"
+license: "MIT"
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/Semantic-oriented-knowledge-representation-for-cyber-defense"
+keywords:
+  - cybersecurity
+  - knowledge representation
+  - semantic reasoning
+  - SOC
+  - SIEM
+  - MITRE ATT&CK

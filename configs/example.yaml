@@ -1,0 +1,5 @@
+delta_t_seconds: 300
+lambda_decay: 0.01
+thresholds:
+  failed_auth_count: 20
+  conn_rate_per_min: 100
